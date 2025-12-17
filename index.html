@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Venta de Números de Lotería</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="logo">TuSuerteHoy</div>
+        <nav class="nav">
+          <a href="#numeros">Números</a>
+          <a href="#como-funciona">Cómo funciona</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </header>
+
+      <main class="main">
+        <section class="hero">
+          <div class="hero-text">
+            <h1>Compra tus números de lotería en segundos</h1>
+            <p>
+              Elige tus números favoritos, paga de forma segura y recibe tu
+              comprobante al instante.
+            </p>
+            <button id="btn-empezar" class="btn btn-primary">
+              Empezar a comprar
+            </button>
+          </div>
+          <div class="hero-card">
+            <h2>Próximo sorteo</h2>
+            <p class="hero-date">Sábado 21:00 hs</p>
+            <p class="hero-prize">Pozo estimado: <span>USD 100.000</span></p>
+            <p class="hero-small">No te quedes sin tu número.</p>
+          </div>
+        </section>
+
+        <section id="numeros" class="section numbers-section">
+          <header class="section-header">
+            <h2>Elige tus números</h2>
+            <p>Haz clic para añadir o quitar números de tu carrito.</p>
+          </header>
+          <div class="numbers-layout">
+            <div class="numbers-panel">
+              <div class="numbers-toolbar">
+                <div>
+                  <label for="precio-numero">Precio por número:</label>
+                  <input
+                    id="precio-numero"
+                    type="number"
+                    min="0"
+                    step="0.1"
+                    value="2"
+                  />
+                  <span class="currency">USD</span>
+                </div>
+                <button id="btn-aleatorios" class="btn btn-secondary">
+                  Añadir 5 aleatorios
+                </button>
+              </div>
+
+              <div class="numbers-grid" id="numbers-grid"></div>
+            </div>
+
+            <aside class="cart" aria-label="Carrito">
+              <h3>Tu carrito</h3>
+              <ul id="cart-list" class="cart-list"></ul>
+              <div class="cart-empty" id="cart-empty">
+                Aún no has seleccionado ningún número.
+              </div>
+              <div class="cart-summary">
+                <div class="row">
+                  <span>Cantidad de números</span>
+                  <span id="cart-count">0</span>
+                </div>
+                <div class="row">
+                  <span>Total</span>
+                  <span id="cart-total">USD 0.00</span>
+                </div>
+                <button id="btn-comprar" class="btn btn-primary" disabled>
+                  Confirmar compra
+                </button>
+                <p id="cart-message" class="cart-message"></p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section id="como-funciona" class="section steps-section">
+          <header class="section-header">
+            <h2>Cómo funciona</h2>
+          </header>
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-number">1</span>
+              <h3>Elige tus números</h3>
+              <p>
+                Selecciona los números que prefieras en la cuadrícula o deja
+                que el sistema los elija por ti.
+              </p>
+            </article>
+            <article class="step-card">
+              <span class="step-number">2</span>
+              <h3>Confirma y paga</h3>
+              <p>
+                Revisa el total y confirma tu compra. (Aquí iría tu pasarela de
+                pago real.)
+              </p>
+            </article>
+            <article class="step-card">
+              <span class="step-number">3</span>
+              <h3>Recibe tu comprobante</h3>
+              <p>
+                Te enviaremos un comprobante por email o WhatsApp con todos los
+                detalles de tu jugada.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="contacto" class="section contact-section">
+          <header class="section-header">
+            <h2>Contacto</h2>
+            <p>Personaliza estos datos con tu información real.</p>
+          </header>
+          <div class="contact-grid">
+            <div>
+              <p><strong>WhatsApp:</strong> +54 11 0000-0000</p>
+              <p><strong>Email:</strong> contacto@tusuertehoy.com</p>
+              <p><strong>Instagram:</strong> @tusuertehoy</p>
+            </div>
+            <form class="contact-form" onsubmit="return false;">
+              <label>
+                Nombre
+                <input type="text" placeholder="Tu nombre" required />
+              </label>
+              <label>
+                Mensaje
+                <textarea
+                  rows="3"
+                  placeholder="Quiero reservar números para el próximo sorteo..."
+                  required
+                ></textarea>
+              </label>
+              <button class="btn btn-secondary" type="submit">
+                Enviar consulta (demo)
+              </button>
+              <p class="form-note">
+                Este formulario es de demostración. Conéctalo a tu backend o a
+                un servicio de email para hacerlo real.
+              </p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>© <span id="year"></span> TuSuerteHoy. Todos los derechos reservados.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
